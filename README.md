@@ -46,9 +46,7 @@
 - 研究具身智能系统，探索与物理世界交互的融合方案  
 - 实现机械臂与视觉传感器的通信集成及实时控制，构建智能视觉识别抓取系统  
 
-## 📈 GitHub统计
-![AlfredHef's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AlfredHef&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AlfredHef&layout=compact&theme=tokyonight)
+
 **AlfredHef/AlfredHef** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -66,3 +64,6 @@ Here are some ideas to get you started:
 - 📫 How to reach me: enfuhuang575@gmail.com  
 - ⚡ Fun fact: no fun fact
 
+## 📈 GitHub统计
+![AlfredHef's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AlfredHef&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AlfredHef&layout=compact&theme=tokyonight)
