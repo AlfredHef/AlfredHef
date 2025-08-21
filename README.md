@@ -1,23 +1,6 @@
 ## Hi there 👋
 
 <!--
-**AlfredHef/AlfredHef** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-## 👋 关于我
-全栈开发者 | 开源爱好者 | 终身学习者  
-
-
 ## 🛠️ 开发领域技术栈  
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=openjdk) &nbsp;
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python) &nbsp;
@@ -66,3 +49,20 @@ Here are some ideas to get you started:
 ## 📈 GitHub统计
 ![AlfredHef's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AlfredHef&show_icons=true&theme=tokyonight)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AlfredHef&layout=compact&theme=tokyonight)
+**AlfredHef/AlfredHef** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+
+-->
+## 👋 关于我
+全栈开发者 | 开源爱好者 | 终身学习者  
+
+- 🔭 I’m currently working on web development and mini-program development  
+- 🌱 I’m currently learning embodied intelligence and AI infrastructure technologies such as CUDA  
+- 👯 I’m looking to collaborate on projects related to web development, mini-programs, or embodied intelligence  
+- 🤔 I’m looking for help with practical applications of CUDA in AI infrastructure and advanced embodied intelligence algorithms  
+- 💬 Ask me about web development, mini-program development, or my learning journey in software engineering  
+- 📫 How to reach me: enfuhuang575@gmail.com  
+- ⚡ Fun fact: no fun fact
+
