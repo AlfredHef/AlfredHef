@@ -64,6 +64,3 @@ Here are some ideas to get you started:
 - 📫 How to reach me: enfuhuang575@gmail.com  
 - ⚡ Fun fact: no fun fact
 
-## 📈 GitHub统计
-![AlfredHef's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AlfredHef&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AlfredHef&layout=compact&theme=tokyonight)
