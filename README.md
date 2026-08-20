@@ -53,14 +53,8 @@ Here are some ideas to get you started:
 
 
 -->
-## 👋 关于我
-全栈开发者 | 开源爱好者 | 终身学习者  
+## 👋 hi
 
-- 🔭 I’m currently working on web development and VLA
-- 🌱 I’m currently learning embodied intelligence(VLA)
-- 👯 I’m looking to collaborate on projects related to web development, or embodied intelligence  
-- 🤔 I’m looking for help with practical applications of CUDA in AI infrastructure and advanced embodied intelligence algorithms  
-- 💬 Ask me about web development, mini-program development, or my learning journey in software engineering  
 - 📫 How to reach me: enfuhuang575@gmail.com  
 - ⚡ Fun fact: no fun fact
 
